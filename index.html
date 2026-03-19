@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Canada Weather App</title>
+
+  <!-- Leaflet CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Samvid's Weather App</h1>
+
+  <div class="controls">
+    <input id="city" placeholder="Enter a Canadian city">
+    <button onclick="getWeather()">Search</button>
+    <button onclick="getLocationWeather()">Use My Location</button>
+  </div>
+
+  <!-- Map -->
+  <div id="map"></div>
+
+  <!-- Weather Output -->
+  <div id="output"></div>
+
+  <!-- Leaflet JS -->
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
